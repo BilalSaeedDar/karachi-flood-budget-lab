@@ -1,0 +1,46 @@
+place_group,status,osm_name,lat,lon,osm_id,note,metres_to_nearest_channel
+Awan-i-Saddar,not found,,,,,,
+Clifton,matched,Clifton,24.8191,67.0262,node/6773446732,"several map points; took one (suburb, then town, then neighbourhood)",420
+DHA,no single point,,,,,only separate Phases are mapped,
+Federal B Area,no single point,,,,,only separate Blocks are mapped,
+Gadap,check,Gadap,25.1317,67.2331,node/7035287249,two different points: Gadap village and Gadap Town,580
+Gharibabad,check,Gharibabad,24.9104,67.0581,way/546787242,common name; confirm it is the one by Liaquatabad,750
+Gulistan-i-Jauhar,matched,Gulistan e Johar,24.9207,67.1356,way/393928299,"several map points; took one (suburb, then town, then neighbourhood)",310
+Gulshan-i-Iqbal,matched,Gulshan-e-Iqbal,24.9067,67.0987,node/6774181549,,2240
+Guru Mandir,check,Gurmandir,24.8804,67.0395,node/7082064732,matched on spelling variant Gurmandir,1280
+Haqqani Chowk,not found,,,,,,
+II Chundrigar Road,road line found,,,,,6 road pieces; report does not say which stretch flooded,
+Korangi,matched,Korangi,24.8266,67.1329,way/530752749,"several map points; took one (suburb, then town, then neighbourhood)",1330
+Korangi Causeway,not found,,,,,,
+Korangi Crossing,not found,,,,,,
+Landhi,matched,Landhi,24.8352,67.1774,node/7324105490,"several map points; took one (suburb, then town, then neighbourhood)",1760
+Liaquatabad,matched,Liaquatabad,24.903,67.0386,node/6773438667,"several map points; took one (suburb, then town, then neighbourhood)",0
+MA Jinnah Road,road line found,,,,,12 road pieces; report does not say which stretch flooded,
+MR Kayani Road,not found,,,,,,
+Malir,matched,Malir,24.8959,67.1969,node/7384093725,,2100
+Malir Nadi,not found,,,,,,
+Memon Goth,matched,Memon Goth,24.9213,67.2531,node/14443848001,"several map points; took one (suburb, then town, then neighbourhood)",1600
+Murtaza Chowrangi,not found,,,,,,
+Nazimabad,matched,Nazimabad,24.9059,67.0307,node/7010818215,"several map points; took one (suburb, then town, then neighbourhood)",770
+Near Superhighway,not found,,,,,,
+North Nazimabad,matched,North Nazimabad,24.9425,67.0477,node/7010818214,,1100
+Orangi Town,matched,Orangi Town,24.9502,66.9939,node/4777267205,,190
+PECHS,matched,PECHS,24.8682,67.0619,way/520256104,,1540
+Punjab Colony,matched,Punjab Colony,24.8303,67.0457,way/483404668,,1230
+Quaidabad,matched,Quaidabad,24.8578,67.2141,node/4775344246,,650
+Rashid Minhas Road,road line found,,,,,44 road pieces; report does not say which stretch flooded,
+Saddar,matched,Saddar,24.859,67.0309,way/719060401,"several map points; took one (suburb, then town, then neighbourhood)",1270
+Sammoo Goth,not found,,,,,,
+Shafiq Mor,not found,,,,,,
+Shah Faisal,matched,Shah Faisal,24.8825,67.1625,node/7324121938,,190
+Shah Latif Town,matched,Shah Latif Town,24.8512,67.2682,node/5339148355,"several map points; took one (suburb, then town, then neighbourhood)",1120
+Sharea Faisal,road line found,,,,,94 road pieces; report does not say which stretch flooded,
+Sohrab Goth,matched,Sohrab Goth,24.9505,67.0897,node/4785718492,,480
+Soldier Bazaar,matched,Soldier Bazaar,24.8755,67.0313,node/6681692936,"several map points; took one (suburb, then town, then neighbourhood)",650
+Stadium Road,road line found,,,,,18 road pieces; report does not say which stretch flooded,
+Steel Town,matched,Steel Town,24.8707,67.3371,way/361459646,,1140
+Sukhan,not found,,,,,,
+Sukkun Nadi,not found,,,,,,
+Teen Talwar,not found,,,,,,
+University Road,road line found,,,,,77 road pieces; report does not say which stretch flooded,
+Zamzama,matched,Zamzama,24.8172,67.0403,node/6773461305,,1010
