@@ -31,6 +31,16 @@
 - Method: each place minus the average of 8 points 1 km around it;
   21 flood places vs 300 random suburbs/neighbourhoods
 - Rule set before running: real only if random picks as low < 5%
+- ## Rainfall check (31 December 2026)
+- Files: 03_rainfall_check.ipynb, rainfall.csv
+- Source: Open-Meteo.com (CC BY 4.0), Copernicus ERA5, daily
+  1981-2025, one point at 24.86 N, 67.01 E
+- Rule set before running: at least half the newspaper figure
+  on 3 of 4 flood days
+- Result: failed, 1 of 4 (13%, 59%, 27%, 10%)
+- Limits: 4 days only; newspaper figures not checked with the Met
+  Office and use different time windows; ERA5 is an area average
+- Code written by Claude (AI), run by me
 - Result: flood median +1.0 m, comparison -0.12 m, random 87%.
   No evidence that flooded places sit in dips.
 - Limits: coarse heights that can include buildings; sea counts
