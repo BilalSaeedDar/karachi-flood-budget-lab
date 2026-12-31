@@ -25,3 +25,14 @@
 - Result (compare_channels.py, written by Claude): median 1,098 m for
   flood places vs 1,109 m for all suburbs and neighbourhoods.
   No clear difference.
+## Height test (31 December 2026)
+- Files: 02_height_test.ipynb, heights.csv
+- Heights: Copernicus DEM GLO-90, via Open-Meteo Elevation API
+- Method: each place minus the average of 8 points 1 km around it;
+  21 flood places vs 300 random suburbs/neighbourhoods
+- Rule set before running: real only if random picks as low < 5%
+- Result: flood median +1.0 m, comparison -0.12 m, random 87%.
+  No evidence that flooded places sit in dips.
+- Limits: coarse heights that can include buildings; sea counts
+  as zero; only 21 places
+- Code written by Claude (AI), run by me
