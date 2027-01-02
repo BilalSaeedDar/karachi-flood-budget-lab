@@ -7,7 +7,7 @@ Early research. It asks:
 
 ## Why I’m doing this
 
-_To be written by me, in my own words._
+Monsoon flooding repeatedly damages homes and livelihoods in Pakistan. Watching relief drives year after year made me realise that emergency aid is critical, but better local data could also help people prepare. That led me to start researching flood risk in Karachi.
 
 ## Findings so far
 
