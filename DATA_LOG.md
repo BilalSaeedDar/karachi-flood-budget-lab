@@ -44,6 +44,16 @@
 - Rule set before running: at least half the newspaper figure
   on 3 of 4 flood days
 - Result: failed, 1 of 4 (13%, 59%, 27%, 10%)
+- 
+## Station check (2 January 2027)
+- Files: 05_station_check.ipynb, station_rain.csv
+- Source: NOAA GHCN-Daily, station PKM00041780 (Karachi airport)
+- Coverage 1981-2025: 11,840 of 16,436 days have a reading
+- Rule (same as ERA5): half the newspaper figure on 3 of 4 days
+- Result: failed, 0 of 4 (2.0, 28.0, 82.3, 0.3 mm vs
+  223.5, 94.7, 200, 170)
+- Not yet explained: very low values may be gaps or errors
+- Code written by Claude (AI), run by me
 - Limits: 4 days only; newspaper figures not checked with the Met
   Office and use different time windows; ERA5 is an area average
 - Code written by Claude (AI), run by me
