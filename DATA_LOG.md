@@ -44,7 +44,7 @@
 - Rule set before running: at least half the newspaper figure
   on 3 of 4 flood days
 - Result: failed, 1 of 4 (13%, 59%, 27%, 10%)
-- 
+  
 ## Station check (2 January 2027)
 - Files: 05_station_check.ipynb, station_rain.csv
 - Source: NOAA GHCN-Daily, station PKM00041780 (Karachi airport)
